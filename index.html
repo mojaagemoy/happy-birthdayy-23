@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#18283f" />
+    <title>Reza's Little Adventure</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div class="location">
+          <span class="chapter" id="chapter">LEVEL 01</span
+          ><strong id="levelName">The Little Town</strong>
+        </div>
+        <div
+          class="cat-counter"
+          id="catCounter"
+          hidden
+          aria-label="Kemajuan misi"
+        >
+          <span id="missionIcon">🐾</span> <strong id="fedCount">0</strong
+          ><span id="missionTotal">/5</span>
+        </div>
+        <div class="heart-counter" aria-label="Hati yang terkumpul">
+          <span class="heart">♥</span><strong id="heartCount">0</strong
+          ><span>/ 23</span>
+        </div>
+        <button
+          class="pause"
+          id="pauseButton"
+          type="button"
+          aria-label="Jeda permainan"
+        >
+          Ⅱ
+        </button>
+      </header>
+
+      <div class="play-area">
+        <div class="controls left-controls" aria-label="Kontrol arah">
+          <div class="direction-pad">
+            <button class="arrow up" data-dir="up" aria-label="Atas">▲</button>
+            <button class="arrow left" data-dir="left" aria-label="Kiri">
+              ◀
+            </button>
+            <button class="arrow right" data-dir="right" aria-label="Kanan">
+              ▶
+            </button>
+            <button class="arrow down" data-dir="down" aria-label="Bawah">
+              ▼
+            </button>
+          </div>
+        </div>
+
+        <section class="world" aria-label="Dunia permainan">
+          <canvas
+            id="game"
+            width="480"
+            height="272"
+            aria-label="Peta kota kecil"
+          ></canvas>
+          <div class="map-label" id="mapLabel">LITTLE TOWN</div>
+          <div class="tip" id="tip" role="status">
+            Kumpulkan 5 hati di kota ini.
+          </div>
+        </section>
+
+        <div class="controls right-controls">
+          <button
+            type="button"
+            id="action"
+            class="action-btn"
+            aria-label="Berinteraksi"
+          >
+            A
+          </button>
+          <span class="control-label" id="actionLabel">INTERACT</span>
+        </div>
+      </div>
+
+      <footer class="game-footer">
+        <span id="objective">Cari 5 hati, lalu pergi ke gerbang.</span
+        ><span class="key-hint">WASD / ↑ ↓ ← → &nbsp;·&nbsp; E / Space</span>
+      </footer>
+
+      <section class="overlay" id="overlay" aria-label="Menu permainan">
+        <div
+          class="ending-confetti"
+          id="endingConfetti"
+          aria-hidden="true"
+        ></div>
+        <div class="dialogue">
+          <canvas
+            id="avatar"
+            width="56"
+            height="56"
+            aria-hidden="true"
+          ></canvas>
+          <span class="eyebrow" id="overlayLabel">A BIRTHDAY ADVENTURE</span>
+          <h1 id="overlayTitle">Reza's Little Adventure.</h1>
+          <p id="overlayText">
+            alooww cwokuu, ikutin permainannya dluu trs temuinn aku di akhir
+            perjalanan. kita mulai dari kota kecil ini dulu. Good luck, Reza
+            Ganteng 12! ♡
+          </p>
+          <button id="startButton" type="button">Start adventure →</button>
+        </div>
+      </section>
+
+      <div class="rotate-note">
+        <div class="phone-icon">▯</div>
+        <strong>Turn your phone sideways.</strong
+        ><span
+          >Petualangan ini paling nyaman dimainkan dalam posisi landscape.</span
+        >
+      </div>
+    </main>
+  </body>
+</html>
